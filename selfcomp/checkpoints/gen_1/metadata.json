@@ -1,0 +1,5 @@
+{
+  "candidate": "AST:short_circuit_impossible_cases",
+  "diff_path": "/Users/jamielevitan/Github/hackathon-project/selfcomp/logs/run_20251108_030446/accepted/1/diff.patch",
+  "contract": "/Users/jamielevitan/Github/hackathon-project/selfcomp/logs/run_20251108_030446/accepted/1/contract.json"
+}

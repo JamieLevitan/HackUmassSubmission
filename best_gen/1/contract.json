@@ -1,0 +1,32 @@
+{
+  "accept": true,
+  "gen": 1,
+  "parent_gen": null,
+  "code_hash": "f21a164634754fe4f53d49254a7250712297fafc313a51bf148c28af6fba9969",
+  "tests": {
+    "public": {
+      "n": 240,
+      "acc": 1.0,
+      "runtime_ms": 8.803047999990099
+    },
+    "holdout": {
+      "n": 72,
+      "acc": 1.0,
+      "runtime_ms": 2.6820019999984623
+    }
+  },
+  "score": {
+    "baseline": 900.0,
+    "candidate": 885.5076386882026,
+    "delta": -14.492361311797367
+  },
+  "stats": {
+    "p_value": 0.05,
+    "mem_peak_mb": null
+  },
+  "safety": {
+    "ok": true,
+    "reasons": []
+  },
+  "diff_path": "/Users/jamielevitan/Github/hackathon-project/selfcomp/logs/run_20251108_030446/accepted/1/diff.patch"
+}

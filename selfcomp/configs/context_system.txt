@@ -1,0 +1,6 @@
+# Reference to the canonical system prompt used for diff generation.
+# Copy the contents of SYSTEM_PROMPT.md or import it dynamically in your
+# orchestrator, but keep this file as the versioned source of truth.
+
+SYSTEM_PROMPT_VERSION = "v1"
+SYSTEM_PROMPT_PATH = "SYSTEM_PROMPT.md"

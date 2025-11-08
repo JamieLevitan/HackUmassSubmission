@@ -1,0 +1,33 @@
+[context]
+system_version = "v1"
+template_version = "t1"
+
+[logs]
+root = "selfcomp/logs"
+
+[retention]
+keep_rejected_days = 3
+keep_rejected_max = 1000
+compress_logs_after_hours = 24
+persist_prompts_for = "accepted_only"
+
+[guards]
+ban_regex = "(import\\s+os|import\\s+sys|subprocess|socket|open\\(|requests|eval|exec)"
+fmt = false
+lint = true
+typecheck = false
+
+[bandit]
+micro_bucket_pct = 0.15
+max_candidates_per_gen = 6
+ucb_c = 1.15
+select_k = 2
+
+[editors]
+use_llm = false
+
+[meta]
+patience = 3
+
+[checkpoint]
+root = "selfcomp/checkpoints"

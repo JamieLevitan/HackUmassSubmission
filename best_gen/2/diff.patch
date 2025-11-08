@@ -1,0 +1,14 @@
+--- solver.py
++++ solver.py
+@@ -18,8 +18,10 @@
+     if max_value <= 0:
+         return max_value
+ 
++    length = len(nums)
+     best = current = nums[0]
+-    for value in nums[1:]:
++    for idx in range(1, length):
++        value = nums[idx]
+         # Either extend the previous subarray or start fresh at this element.
+         current = max(value, current + value)
+         best = max(best, current)

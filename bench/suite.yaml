@@ -1,0 +1,14 @@
+workload:
+  loader: bench.workloads.subarray:load_cases
+buckets:
+  micro:
+    count: 8
+    weight: 0.15
+  full:
+    count: 40
+    weight: 0.70
+  holdout:
+    count: 12
+    weight: 0.15
+metrics:
+  score_formula: "1000*acc - 100*log2(runtime_ms/baseline_ms + 1)"

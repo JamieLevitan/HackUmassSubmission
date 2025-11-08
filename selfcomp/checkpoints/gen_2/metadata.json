@@ -1,0 +1,5 @@
+{
+  "candidate": "AST:hoist_invariants",
+  "diff_path": "/Users/jamielevitan/Github/hackathon-project/selfcomp/logs/run_20251108_030446/accepted/2/diff.patch",
+  "contract": "/Users/jamielevitan/Github/hackathon-project/selfcomp/logs/run_20251108_030446/accepted/2/contract.json"
+}
